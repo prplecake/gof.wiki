@@ -89,3 +89,7 @@ Options:
 ```yaml
 format: plain
 ```
+
+# lastupdated
+
+A key set by `gof` with the datetime of when it last ran. Used to prevent duplicates from being posted.
