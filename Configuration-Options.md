@@ -1,4 +1,4 @@
-You can have any number of accounts and any number of feeds per account. An example configuration can be found [here](https://github.com/prplecake/gof/blob/master/gof.yaml.example)
+You can have any number of accounts and any number of feeds per account. An example configuration can be found [here](https://github.com/prplecake/gof/blob/master/gof.yaml.example).
 
 # accounts
 
