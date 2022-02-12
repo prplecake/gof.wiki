@@ -1,6 +1,40 @@
 You can have any number of accounts and any number of feeds per account. An example configuration can be found [here](https://github.com/prplecake/gof/blob/master/gof.yaml.example)
 
-## Feed Options
+# accounts
+
+A sequence of account mappings.
+
+## name
+
+The name for the account
+
+Default: *None*
+
+```yaml
+- name: example.com
+```
+
+## accesstoken
+
+The access token for the account's instance. You can generate one with the [Fediverse API Token Generator](https://tools.splat.soy/fediverse-access-token).
+
+Default: *None*
+
+```yaml
+accesstoken: <your_access_token>
+```
+
+# instanceurl
+
+The URL of the account's instance.
+
+```yaml
+instanceurl: https://example.com
+```
+
+## feeds
+
+A sequence of feed  mappings. 
 
 ### url
 
@@ -32,6 +66,8 @@ template: |-
 ```
 
 ### summary
+
+A boolean to decide whether to show a summary of an article or not.
 
 Default: `false`
 
